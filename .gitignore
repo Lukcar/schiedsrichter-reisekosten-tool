@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+release/
+
+auto_pdf_app/__pycache__/
+auto_pdf_app/chrome_profile/
+auto_pdf_app/output/
+auto_pdf_app/credentials.ini
+auto_pdf_app/profiles.json
+auto_pdf_app/settings.json
+auto_pdf_app/output_preview.png
+auto_pdf_app/template_preview_sum.png
